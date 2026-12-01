@@ -7,4 +7,8 @@ Goals:
 
 2: Learning more about website management, front-end development, and back-end development using HTML, CSS, and JavaScript. I want to also be able to host other projects of mine using this website.
 
+3: Surprising Isabella with a birthday website/message/whatever!
+
+12/1/26: As of writing, this website/repo will remain (mostly) untouched, as it completed its goal and purpose to me.
+
 
